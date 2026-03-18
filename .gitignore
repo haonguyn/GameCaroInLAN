@@ -1,0 +1,52 @@
+# C# / Visual Studio .gitignore
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# Executables
+*.exe
+*.exe.config
+*.dll
+*.pdb
+*.ilk
+*.aps
+*.ncb
+*.opendb
+*.dbmdl
+*.sdf
+
+# NuGet Packages
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
